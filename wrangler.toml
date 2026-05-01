@@ -1,0 +1,4 @@
+name = "graphical-calculator"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+account_id = "ba0deeda02683eb6c8391e6ffe332799"
